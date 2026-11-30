@@ -87,3 +87,5 @@ http://ip365.cx:80/live/MAGWQAR2Y5W/ML657LUH/1426549.ts
 http://ip365.cx:80/live/MAGWQAR2Y5W/ML657LUH/1205715.ts
 #EXTINF:-1 tvg-id="Arena4.hu" tvg-name="Cagliari- AC Milan" tvg-logo="https://iptv-epg.org/images/NmSYg4QwhXzKOZu9ewMiotS19KB6bc46zVVa5sth9gdcg0NZJC9oLCNyuBm41JqQ_ji0P2VXF4foRj5_RjspehUE3Jtef8-U9-a4NP3Ju34" group-title="🏆 ARENA 🏆 ",Cagliari- AC Milan
 http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 tvg-id="Spiler2TV.hu" tvg-name="Espanyol - Getafe" tvg-logo="https://iptv-epg.org/images/bQ9CKBhnN5tQN59FIYxUgQCBNdPxM4MgmKscxj41-GloxiyhRqgjAdi_cWSgXWCQ-cuykzLEMjcNzkxQ6tUnKDJpYZ3PQbpTeu9Nu_p1NsM8uCc" group-title="🏆 ARENA 🏆 ",Espanyol - Getafe
+http://88.212.7.14/live/spiler2/index.m3u8
