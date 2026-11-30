@@ -182,6 +182,9 @@
   </channel><channel id="ArenaTV.si">
     <display-name>SI - Arena TV</display-name>
     <icon src="https://iptv-epg.org/images/HdC4oEaikEdc_A-0TMm-kxQaWeIk-aMJDAEYo4BnVCz7Vk6SlwJYWKKfXFtUc8dNJoD787etIjBKFXnDctY7P7WO9QeJO-LuxJ2KA90LroA1uA"/>
+  </channel><channel id="Spiler2TV.hu">
+    <display-name>HU - Spíler2 TV</display-name>
+    <icon src="https://iptv-epg.org/images/bQ9CKBhnN5tQN59FIYxUgQCBNdPxM4MgmKscxj41-GloxiyhRqgjAdi_cWSgXWCQ-cuykzLEMjcNzkxQ6tUnKDJpYZ3PQbpTeu9Nu_p1NsM8uCc"/>
   </channel><programme start="20261129233000 +0000" stop="20261130000000 +0000" channel="ArenaSport1.bh">
     <category lang="sr">Premier League Stories</category>
     <desc lang="sr">Engleska liga.</desc>
@@ -11235,7 +11238,7 @@ Skót bajnokság - összefoglaló / 15. forduló.</desc>
     <date>2026</date>
     <desc lang="hu">Cagliari - Milan
 Az olasz futball legjobb mérkőzéseit ezúttal is a Network4 csatornáin lehet követni.</desc>
-    <title lang="hu">Cagliari - Milan</title>
+    <title lang="hu">Labdarúgás - Olasz Bajnokság</title>
   </programme><programme start="20261130214500 +0000" stop="20261201011500 +0000" channel="Arena4.hu">
     <category lang="hu">Sports</category>
     <date>2026</date>
@@ -20295,4 +20298,1394 @@ Emisija za sve ljubitelje ovog sporta, koji su se zasitili "industrijskog", viso
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW"/>
+  </programme><programme start="20261129172000 +0000" stop="20261129172500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E2 — Léderer Ákos
+A SpílerTV 10. születésnapját köszöntő műsor.</desc>
+    <episode-num>E2</episode-num>
+    <title lang="hu">Spíler 10</title>
+  </programme><programme start="20261129172500 +0000" stop="20261129194000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E138
+Spanyol első osztályú labdarúgó-bajnokság 2025/2026.</desc>
+    <episode-num>S2021 E138</episode-num>
+    <title lang="hu">Football - Primera División</title>
+  </programme><programme start="20261129194000 +0000" stop="20261129195500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E13 — Lamine Yamal - Legszebb pillanatok
+A sorozat bemutatja a La Liuga futball-legendáit.</desc>
+    <episode-num>E13</episode-num>
+    <title lang="hu">La Liga miniprogramok</title>
+  </programme><programme start="20261129195500 +0000" stop="20261129221000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E139 — Real Sociedad - Sevilla FC
+Spanyol első osztályú labdarúgó-bajnokság 2025/2026.</desc>
+    <episode-num>S2021 E139</episode-num>
+    <title lang="hu">Football - Primera División</title>
+  </programme><programme start="20261129221000 +0000" stop="20261130002000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E137 — RC Deportivo - FC Barcelona
+Spanyol első osztályú labdarúgó-bajnokság 2025/2026.</desc>
+    <episode-num>S2021 E137</episode-num>
+    <title lang="hu">Football - Primera División</title>
+  </programme><programme start="20261130002000 +0000" stop="20261130003000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E14 — Lamine Yamal - TOP5
+A sorozat bemutatja a La Liuga futball-legendáit.</desc>
+    <episode-num>E14</episode-num>
+    <title lang="hu">La Liga miniprogramok</title>
+  </programme><programme start="20261130003000 +0000" stop="20261130012500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">ismeretterjeszto-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E5 — Lucky Laylock menekülése Kréta szigetéről
+A sorozat a második világháború legnagyobb hőseit mutatja be: azokat az embereket, akik akkor sem adták fel a harcot, amikor már minden reménytelennek tűnt. Sok esetben emberek százezreit mentették meg _ nem egyszer saját életük feláldozásával. A soha nem látott eredeti felvételeket a téma legnagyobb szakértői kommentálják, a legizgalmasabb jeleneteket pedig játékfilmes eszközökkel elevenítették fel a sorozat készítői.</desc>
+    <episode-num>S1 E5</episode-num>
+    <title lang="hu">Fejezetek a II. világháborúból</title>
+    <title lang="xx">Narrow Escapes Of World War II. / Lucky Laycock's Escape From Crete</title>
+  </programme><programme start="20261130012500 +0000" stop="20261130021500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E7 — A végső megoldás
+A náci párt üstökösszerű hatalomra jutása 1930-ben kezdődött, amikor 107 mandátumot szerzett a német parlamentben, a Reichstagban. 1932 júliusában a náci párt 230 képviselőjével a Reichstag legnagyobb politikai pártja lett..</desc>
+    <episode-num>S1 E7</episode-num>
+    <title lang="hu">A náci párt felemelkedése</title>
+    <title lang="xx">The Rise Of The Nazi Party / The Final Solution</title>
+  </programme><programme start="20261130021500 +0000" stop="20261130030000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Michael Davidson</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E8
+A Mike Davidson műsorvezetésével készült, magával ragadó dokumentumfilm-sorozat által különleges munkafolyamatokba nyerhetünk betekintést. Nyomon követhetjük, ahogyan azokkal a védősisakos hősökkel dolgozik együtt, akik működésben tartják a világ legnagyobb és legkeményebb gépeit _ teljesítve a küldetéseket és elvégezve a munkát.</desc>
+    <episode-num>S4 E8</episode-num>
+    <title lang="hu">Hogyan javították meg?</title>
+  </programme><programme start="20261130030000 +0000" stop="20261130032000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Sérvek és dühkitörések
+Marc akkora rakományt kap, amekkora már a \"vaddisznónak\" is sok lehet. Közben Dusty elakad a nagyon különleges szobraival, és út közben megtanulja, hogy a ragasztószalag sem javít meg mindent.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Hernias and Hissy Fits</title>
+  </programme><programme start="20261130032000 +0000" stop="20261130040500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">ismeretterjeszto-musor</category>
+    <credits>
+      <director>Garth A. Dyke</director>
+      <director>Tara Shortt</director>
+      <producer>Emily Shank</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S1 E4 — Védősisakok és otthonok
+A gerendák királyai sorozatban megismerkedhet a világ legjobb faházépítőivel, akik a gazdagok és híresek fából készült otthonait építik. Minden nap új megpróbáltatásokat hoz számukra: hiába ők a legjobbak, nekik sem egyszerű a munkájuk. Hol komplikált szerkezeteket kell felállítani a világ túlsó végében, hol heves temperamentumú ügyfelekkel kell bánniuk, hol öntelt mesteremberekkel, az időjárás viszontagságaival vagy egymással akad problémájuk _ a tét magasabb már nem is lehetne. A legegyszerűbb rutinfeladat is halálossá válhat, ha 1,8 tonnás gerendákat mozgat az ember, a csapat azonban minden akadállyal szembeszegülve váltja valóra az álmokat a világ legszebb, kézzel készített faházainak létrehozásával.</desc>
+    <episode-num>S1 E4</episode-num>
+    <title lang="hu">A gerendák királyai</title>
+    <title lang="xx">Timber Kings / Hard Hat &amp;amp; Home</title>
+  </programme><programme start="20261130040500 +0000" stop="20261130044500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Finn-Erik Rognan</director>
+      <actor>Lance Mackey</actor>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">E1
+Alaszka fagyos és vadregényes vidékén járunk, ahol ez a dokumentum-sorozat valósághűen tükrözi a zord körülményeket. Egy csodálatos és különleges világ nyílik meg előttünk, amelyben ezúttal négylábú barátaink az igazi főszereplők. Bepillantást nyerhetünk ugyanis a világ leghíresebb és legelismertebb kutyaszánhúzói életébe.</desc>
+    <episode-num>E1</episode-num>
+    <title lang="hu">A jég hátán</title>
+  </programme><programme start="20261130044500 +0000" stop="20261130054500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <date>2026</date>
+    <desc lang="hu">S4 E6 — Csempészek és kalózok
+A Hadihajók ismeretterjesztő dokumentumfilm-sorozat a tengeri hadviselés fejlődését mutatja be. A sorozat fő témái között vannak a hajózás és a haditechnika változása az első és a második világháború idején, a híres tengeri ütköztek, csaták és túlélési történetek, valamint a harci hajók, rombolók és repülőgép-hordozók szerepe a katonai műveletekben.</desc>
+    <episode-num>S4 E6</episode-num>
+    <title lang="hu">Hadihajók</title>
+    <title lang="xx">Combat Ships / Smugglers and Pirates</title>
+  </programme><programme start="20261130054500 +0000" stop="20261130064500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Michael Davidson</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S2 E6
+A Mike Davidson műsorvezetésével készült, magával ragadó dokumentumfilm-sorozat által különleges munkafolyamatokba nyerhetünk betekintést. Nyomon követhetjük, ahogyan azokkal a védősisakos hősökkel dolgozik együtt, akik működésben tartják a világ legnagyobb és legkeményebb gépeit _ teljesítve a küldetéseket és elvégezve a munkát.</desc>
+    <episode-num>S2 E6</episode-num>
+    <title lang="hu">Hogyan javították meg?</title>
+    <title lang="xx">How Did They Fix That? / Snowbird Ski Resort</title>
+  </programme><programme start="20261130064500 +0000" stop="20261130074000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E16 — Második esély bajnokság: döntő
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E16</episode-num>
+    <title lang="hu">Tűzben edzett / Pankrátor különszám</title>
+    <title lang="xx">Forged in Fire / WWE Edition</title>
+  </programme><programme start="20261130074000 +0000" stop="20261130084000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Matthew Shewchuk</director>
+      <director>Tim Hardy</director>
+      <producer>Mark Miller</producer>
+      <producer>Todd Serotiuk</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E3 — A félelem mindig elkísér
+Ebben a kanadai reality sorozatban bemutatják nekünk, hogy a teherautók és a nehéz járművek szállítmányait milyen körültekintően és többszörösen biztosítják a különböző hatóságok által, vagy éppen az esetleges elakadásukat segítik. A sorozat leginkább az Ontario mentén elhelyezkedő 401-es főút forgalmára koncentrál.</desc>
+    <episode-num>S4 E3</episode-num>
+    <title lang="hu">Országúti életmentők</title>
+    <title lang="xx">Heavy Rescue: 401 / There's Always Fear</title>
+  </programme><programme start="20261130084000 +0000" stop="20261130093500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S11 E12 — Szélforduló
+Vannak amerikaiak, akik még mindig a természetből élnek, vagyis vadászattal, csapdaállítással tartják el a családjukat. Ők a Hegyi emberek. Túlélésük titka a több száz év alatt tökéletesített tudásuk. A sorozat az Appalache-hegységtől a Sziklás-hegységen át Alaszkáig követi őket, ahogyan megküzdenek a téllel, hogy az év leghidegebb hónapjaiban megszerezzék a túléléshez szükséges élelmet és pénzt. Akár az idealizmus, akár a generációkon át öröklött hagyomány hajtja őket, a hegylakók túlélési eszközei egyformák. Nézzék meg, hogyan küzdenek az elemekkel a hegylakók, pl. Eustace Conway és Tom Orr, hogy életben tartsák magukat és családjukat Amerika legbarátságtalanabb vidékein..</desc>
+    <episode-num>S11 E12</episode-num>
+    <title lang="hu">Hegyi emberek</title>
+    <title lang="xx">Mountain Men / Turning Tides</title>
+  </programme><programme start="20261130093500 +0000" stop="20261130103000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E17 — Memóriajáték
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E17</episode-num>
+    <title lang="hu">Tűzben edzett / Sarki kohó</title>
+    <title lang="xx">Forged in Fire / Arctic Forge</title>
+  </programme><programme start="20261130103000 +0000" stop="20261130110000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Automata-örvényben
+Jessica Samko elnyer egy bizarr, farsangi rakományt, de a mellékrakomány hattyúfiókákkal meggyűlik a baja. Komoly próbatételt jelent Jarrettnek a műtárgynak is felérő automata, amit Chicagóba kell szállítania.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Stuck in the Vending Vortex</title>
+  </programme><programme start="20261130110000 +0000" stop="20261130113000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Libabőrös út
+Samko vonakodva áll össze Jenn-nel, aki bevállalja a súlycsoportján felüli melót. Amikor Jenn nem teljesen őszinte vele, Samko megfenyegeti, hogy borítja az egész megbízatást.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Goose Bumps in the Road</title>
+  </programme><programme start="20261130113000 +0000" stop="20261130115500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S6 E7 — A nyafogós oldal
+Néhány magánfuvarozó rájött arra, hogy vagyonokat kereshet olyan áruk szállításával, melyekhez a hagyományos fuvarozók hozzá sem érnének. Ezek a versenyképes és kreatív szállítók hajlandók plusz kilométereket bevállalni, vagy túlméretezett, alaktalan és furcsa rakományokat is leszállítani. Nézzék meg ezt a mindennapos harcot Amerika országútjain. Ki ér oda időben, kié a legnagyobb haszon és ki fut útlezárásba? Ebben a világban csak annyit érsz, amennyit az utolsó rakományod..</desc>
+    <episode-num>S6 E7</episode-num>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / The Silver Whining Playbook</title>
+  </programme><programme start="20261130115500 +0000" stop="20261130125500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Matthew Shewchuk</director>
+      <director>Tim Hardy</director>
+      <producer>Mark Miller</producer>
+      <producer>Todd Serotiuk</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E4 — Nem éppen az ideális helyzet..
+Ebben a kanadai reality sorozatban bemutatják nekünk, hogy a teherautók és a nehéz járművek szállítmányait milyen körültekintően és többszörösen biztosítják a különböző hatóságok által, vagy éppen az esetleges elakadásukat segítik. A sorozat leginkább az Ontario mentén elhelyezkedő 401-es főút forgalmára koncentrál.</desc>
+    <episode-num>S4 E4</episode-num>
+    <title lang="hu">Országúti életmentők</title>
+    <title lang="xx">Heavy Rescue: 401 / Not the Best Spot to Be</title>
+  </programme><programme start="20261130125500 +0000" stop="20261130132500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Guy Fiorita</director>
+      <director>Rennik Soholt</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S5 E6
+Begördül az üzletbe az 1950-es Cushman fagylaltos kocsi, Rick és a többiek retro-kalandra indulnak.</desc>
+    <episode-num>S5 E6</episode-num>
+    <title lang="hu">Amerikai restaurálás</title>
+    <title lang="xx">American Restoration / Ameri-Cone Dream</title>
+  </programme><programme start="20261130132500 +0000" stop="20261130135000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Guy Fiorita</director>
+      <director>Rennik Soholt</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S5 E5
+Buzz Aldrin és Gene Cernan aláírásával ellátott, 1964-es NASA jetpack kerül a műhelybe, amit a Gemini-programban használtak. A helyreállítása nagy kihívást jelent.</desc>
+    <episode-num>S5 E5</episode-num>
+    <title lang="hu">Amerikai restaurálás</title>
+    <title lang="xx">American Restoration / Astro-Nuts and Bolts</title>
+  </programme><programme start="20261130135000 +0000" stop="20261130145000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">ismeretterjeszto-musor</category>
+    <credits>
+      <director>Garth A. Dyke</director>
+      <director>Tara Shortt</director>
+      <producer>Emily Shank</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S1 E8 — Német hatékonyság
+Beat különleges, western stílusú szalont rak össze egy gazdag német párnak, akik stílusosan szeretnék szórakoztatni vendégeiket.</desc>
+    <episode-num>S1 E8</episode-num>
+    <title lang="hu">A gerendák királyai</title>
+    <title lang="xx">Timber Kings / German Efficiency</title>
+  </programme><programme start="20261130145000 +0000" stop="20261130154500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E18 — Pankrátor különszám
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E18</episode-num>
+    <title lang="hu">Tűzben edzett / Polgárháborús harc</title>
+    <title lang="xx">Forged in Fire / Civil War Battle</title>
+  </programme><programme start="20261130154500 +0000" stop="20261130164000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E19 — Sarki kohó
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E19</episode-num>
+    <title lang="hu">Tűzben edzett / Kaszinós kihívás</title>
+    <title lang="xx">Forged in Fire / Casino Challenge</title>
+  </programme><programme start="20261130164000 +0000" stop="20261130174000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S11 E13 — Leszámolás
+Vannak amerikaiak, akik még mindig a természetből élnek, vagyis vadászattal, csapdaállítással tartják el a családjukat. Ők a Hegyi emberek. Túlélésük titka a több száz év alatt tökéletesített tudásuk. A sorozat az Appalache-hegységtől a Sziklás-hegységen át Alaszkáig követi őket, ahogyan megküzdenek a téllel, hogy az év leghidegebb hónapjaiban megszerezzék a túléléshez szükséges élelmet és pénzt. Akár az idealizmus, akár a generációkon át öröklött hagyomány hajtja őket, a hegylakók túlélési eszközei egyformák. Nézzék meg, hogyan küzdenek az elemekkel a hegylakók, pl. Eustace Conway és Tom Orr, hogy életben tartsák magukat és családjukat Amerika legbarátságtalanabb vidékein..</desc>
+    <episode-num>S11 E13</episode-num>
+    <title lang="hu">Hegyi emberek</title>
+    <title lang="xx">Mountain Men / Final Face Off</title>
+  </programme><programme start="20261130174000 +0000" stop="20261130181000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Automata-örvényben
+Jessica Samko elnyer egy bizarr, farsangi rakományt, de a mellékrakomány hattyúfiókákkal meggyűlik a baja. Komoly próbatételt jelent Jarrettnek a műtárgynak is felérő automata, amit Chicagóba kell szállítania.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Stuck in the Vending Vortex</title>
+  </programme><programme start="20261130181000 +0000" stop="20261130195500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E14 — 14. forduló
+A spanyol első osztalyú labdarúgó-bajnokság 2026/2027-es mérkőzéseinek összefoglalója.</desc>
+    <episode-num>E14</episode-num>
+    <title lang="hu">La Liga Összefoglaló</title>
+  </programme><programme start="20261130195500 +0000" stop="20261130233000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E140 — RCD Espanyol - Getafe CF
+RCD Espanyol - Getafe CF.</desc>
+    <episode-num>S2021 E140</episode-num>
+    <title lang="hu">RCD Espanyol - Getafe CF</title>
+  </programme><programme start="20261130233000 +0000" stop="20261201002500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E19 — Sarki kohó
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E19</episode-num>
+    <title lang="hu">Tűzben edzett / Kaszinós kihívás</title>
+    <title lang="xx">Forged in Fire / Casino Challenge</title>
+  </programme><programme start="20261201002500 +0000" stop="20261201012000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S11 E13 — Leszámolás
+Vannak amerikaiak, akik még mindig a természetből élnek, vagyis vadászattal, csapdaállítással tartják el a családjukat. Ők a Hegyi emberek. Túlélésük titka a több száz év alatt tökéletesített tudásuk. A sorozat az Appalache-hegységtől a Sziklás-hegységen át Alaszkáig követi őket, ahogyan megküzdenek a téllel, hogy az év leghidegebb hónapjaiban megszerezzék a túléléshez szükséges élelmet és pénzt. Akár az idealizmus, akár a generációkon át öröklött hagyomány hajtja őket, a hegylakók túlélési eszközei egyformák. Nézzék meg, hogyan küzdenek az elemekkel a hegylakók, pl. Eustace Conway és Tom Orr, hogy életben tartsák magukat és családjukat Amerika legbarátságtalanabb vidékein..</desc>
+    <episode-num>S11 E13</episode-num>
+    <title lang="hu">Hegyi emberek</title>
+    <title lang="xx">Mountain Men / Final Face Off</title>
+  </programme><programme start="20261201012000 +0000" stop="20261201021000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Philip Nugus</director>
+      <actor>Sir Winston Churchill</actor>
+      <actor>Hermann Göring</actor>
+      <actor>Heinrich Himmler</actor>
+      <actor>Adolf Hitler</actor>
+      <actor>Robert Powell</actor>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">E4 — A hosszú kések éjszakája
+A sorozat Adolf Hitler történetén keresztül mutatja be a nagylétszámú biztonsági egységét, testőrsége fenyegető jelenlétét. Hitler lengyelországi katonai főhadiszállása, amelyet különlegesen álcáztak és megerősítettek, számos merényletkísérlet áldozata lett _ köztük pedig volt egy, amelyik a legközelebb állt a sikerhez..</desc>
+    <episode-num>E4</episode-num>
+    <title lang="hu">Hitler testőrei</title>
+    <title lang="xx">Hitler's Bodyguard / Night of the Long Knives</title>
+  </programme><programme start="20261201021000 +0000" stop="20261201023000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Libabőrös út
+Samko vonakodva áll össze Jenn-nel, aki bevállalja a súlycsoportján felüli melót. Amikor Jenn nem teljesen őszinte vele, Samko megfenyegeti, hogy borítja az egész megbízatást.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Goose Bumps in the Road</title>
+  </programme><programme start="20261201023000 +0000" stop="20261201031500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <date>2026</date>
+    <desc lang="hu">S4 E6 — Csempészek és kalózok
+A Hadihajók ismeretterjesztő dokumentumfilm-sorozat a tengeri hadviselés fejlődését mutatja be. A sorozat fő témái között vannak a hajózás és a haditechnika változása az első és a második világháború idején, a híres tengeri ütköztek, csaták és túlélési történetek, valamint a harci hajók, rombolók és repülőgép-hordozók szerepe a katonai műveletekben.</desc>
+    <episode-num>S4 E6</episode-num>
+    <title lang="hu">Hadihajók</title>
+    <title lang="xx">Combat Ships / Smugglers and Pirates</title>
+  </programme><programme start="20261201031500 +0000" stop="20261201040000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Michael Davidson</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S2 E6
+A Mike Davidson műsorvezetésével készült, magával ragadó dokumentumfilm-sorozat által különleges munkafolyamatokba nyerhetünk betekintést. Nyomon követhetjük, ahogyan azokkal a védősisakos hősökkel dolgozik együtt, akik működésben tartják a világ legnagyobb és legkeményebb gépeit _ teljesítve a küldetéseket és elvégezve a munkát.</desc>
+    <episode-num>S2 E6</episode-num>
+    <title lang="hu">Hogyan javították meg?</title>
+    <title lang="xx">How Did They Fix That? / Snowbird Ski Resort</title>
+  </programme><programme start="20261201040000 +0000" stop="20261201044000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Finn-Erik Rognan</director>
+      <actor>Lance Mackey</actor>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">E2
+Alaszka fagyos és vadregényes vidékén járunk, ahol ez a dokumentum-sorozat valósághűen tükrözi a zord körülményeket. Egy csodálatos és különleges világ nyílik meg előttünk, amelyben ezúttal négylábú barátaink az igazi főszereplők. Bepillantást nyerhetünk ugyanis a világ leghíresebb és legelismertebb kutyaszánhúzói életébe.</desc>
+    <episode-num>E2</episode-num>
+    <title lang="hu">A jég hátán</title>
+  </programme><programme start="20261201044000 +0000" stop="20261201054000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <date>2026</date>
+    <desc lang="hu">S4 E7 — Rekorderek
+A Hadihajók ismeretterjesztő dokumentumfilm-sorozat a tengeri hadviselés fejlődését mutatja be. A sorozat fő témái között vannak a hajózás és a haditechnika változása az első és a második világháború idején, a híres tengeri ütköztek, csaták és túlélési történetek, valamint a harci hajók, rombolók és repülőgép-hordozók szerepe a katonai műveletekben.</desc>
+    <episode-num>S4 E7</episode-num>
+    <title lang="hu">Hadihajók</title>
+    <title lang="xx">Combat Ships / Record Breakers</title>
+  </programme><programme start="20261201054000 +0000" stop="20261201064000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Michael Davidson</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S2 E7
+A Mike Davidson műsorvezetésével készült, magával ragadó dokumentumfilm-sorozat által különleges munkafolyamatokba nyerhetünk betekintést. Nyomon követhetjük, ahogyan azokkal a védősisakos hősökkel dolgozik együtt, akik működésben tartják a világ legnagyobb és legkeményebb gépeit _ teljesítve a küldetéseket és elvégezve a munkát.</desc>
+    <episode-num>S2 E7</episode-num>
+    <title lang="hu">Hogyan javították meg?</title>
+    <title lang="xx">How Did They Fix That? / UPS Worldport</title>
+  </programme><programme start="20261201064000 +0000" stop="20261201073500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E18 — Pankrátor különszám
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E18</episode-num>
+    <title lang="hu">Tűzben edzett / Polgárháborús harc</title>
+    <title lang="xx">Forged in Fire / Civil War Battle</title>
+  </programme><programme start="20261201073500 +0000" stop="20261201083500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Matthew Shewchuk</director>
+      <director>Tim Hardy</director>
+      <producer>Mark Miller</producer>
+      <producer>Todd Serotiuk</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E4 — Nem éppen az ideális helyzet..
+Ebben a kanadai reality sorozatban bemutatják nekünk, hogy a teherautók és a nehéz járművek szállítmányait milyen körültekintően és többszörösen biztosítják a különböző hatóságok által, vagy éppen az esetleges elakadásukat segítik. A sorozat leginkább az Ontario mentén elhelyezkedő 401-es főút forgalmára koncentrál.</desc>
+    <episode-num>S4 E4</episode-num>
+    <title lang="hu">Országúti életmentők</title>
+    <title lang="xx">Heavy Rescue: 401 / Not the Best Spot to Be</title>
+  </programme><programme start="20261201083500 +0000" stop="20261201093500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S11 E13 — Leszámolás
+Vannak amerikaiak, akik még mindig a természetből élnek, vagyis vadászattal, csapdaállítással tartják el a családjukat. Ők a Hegyi emberek. Túlélésük titka a több száz év alatt tökéletesített tudásuk. A sorozat az Appalache-hegységtől a Sziklás-hegységen át Alaszkáig követi őket, ahogyan megküzdenek a téllel, hogy az év leghidegebb hónapjaiban megszerezzék a túléléshez szükséges élelmet és pénzt. Akár az idealizmus, akár a generációkon át öröklött hagyomány hajtja őket, a hegylakók túlélési eszközei egyformák. Nézzék meg, hogyan küzdenek az elemekkel a hegylakók, pl. Eustace Conway és Tom Orr, hogy életben tartsák magukat és családjukat Amerika legbarátságtalanabb vidékein..</desc>
+    <episode-num>S11 E13</episode-num>
+    <title lang="hu">Hegyi emberek</title>
+    <title lang="xx">Mountain Men / Final Face Off</title>
+  </programme><programme start="20261201093500 +0000" stop="20261201103000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E19 — Sarki kohó
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E19</episode-num>
+    <title lang="hu">Tűzben edzett / Kaszinós kihívás</title>
+    <title lang="xx">Forged in Fire / Casino Challenge</title>
+  </programme><programme start="20261201103000 +0000" stop="20261201110000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Sima vitorlázás, durva lovaglás
+Marc már újra vízre tenné a kézzel készült lakóhajót, de a család rossz élményei miatt ez a próbálkozása majdnem megfeneklik. Jarrett emberére akad, amikor a bizarr rakomány mellé még útitársat is kap.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Smooth Sailin', Rough Ridin'</title>
+  </programme><programme start="20261201110000 +0000" stop="20261201113000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S6 E9 — Minigolf és masszív fejfájás
+Néhány magánfuvarozó rájött arra, hogy vagyonokat kereshet olyan áruk szállításával, melyekhez a hagyományos fuvarozók hozzá sem érnének. Ezek a versenyképes és kreatív szállítók hajlandók plusz kilométereket bevállalni, vagy túlméretezett, alaktalan és furcsa rakományokat is leszállítani. Nézzék meg ezt a mindennapos harcot Amerika országútjain. Ki ér oda időben, kié a legnagyobb haszon és ki fut útlezárásba? Ebben a világban csak annyit érsz, amennyit az utolsó rakományod..</desc>
+    <episode-num>S6 E9</episode-num>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Mini Golf &amp;amp; Massive Headaches</title>
+  </programme><programme start="20261201113000 +0000" stop="20261201115500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Power Rangers és vámpírtőrök
+Jenn-nek talán a világot nem kell megmentenie, de a határidőt mindenképp tartania kell, amikor egy 5 méter magas Power Ranger figurát kell leszállítania egy zsúrba. Közben Todd és Tamera egy kimerítő, vámpíros rakománnyal New Orleans-be igyekszik.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Power Rangers &amp;amp; Vampire Dangers</title>
+  </programme><programme start="20261201115500 +0000" stop="20261201125500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Matthew Shewchuk</director>
+      <director>Tim Hardy</director>
+      <producer>Mark Miller</producer>
+      <producer>Todd Serotiuk</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E5 — Felszabadítani az autópályát
+Ebben a kanadai reality sorozatban bemutatják nekünk, hogy a teherautók és a nehéz járművek szállítmányait milyen körültekintően és többszörösen biztosítják a különböző hatóságok által, vagy éppen az esetleges elakadásukat segítik. A sorozat leginkább az Ontario mentén elhelyezkedő 401-es főút forgalmára koncentrál.</desc>
+    <episode-num>S4 E5</episode-num>
+    <title lang="hu">Országúti életmentők</title>
+    <title lang="xx">Heavy Rescue: 401 / Free the Highway</title>
+  </programme><programme start="20261201125500 +0000" stop="20261201132500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Guy Fiorita</director>
+      <director>Rennik Soholt</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S6 E7
+A legendás illuzionista David Copperfield telefonál, hogy helyre kellene állítani varázsmúzeuma két darabját, Ricken a sor, hogy bemutassa legügyesebb trükkjeit.</desc>
+    <episode-num>S6 E7</episode-num>
+    <title lang="hu">Amerikai restaurálás</title>
+    <title lang="xx">American Restoration / David Copperfield: Rick Works His Magic</title>
+  </programme><programme start="20261201132500 +0000" stop="20261201135000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Guy Fiorita</director>
+      <director>Rennik Soholt</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S5 E7
+Ráncfelvarrásra szorul egy 1960-as elektromos miniautó, amit autóstalálkozókra szeretnének vinni, de az utakon is használhatónak kell lennie. Ricket meghívja a Dodgers, hogy ő végezze el a kezdődobást az egyik meccsükön.</desc>
+    <episode-num>S5 E7</episode-num>
+    <title lang="hu">Amerikai restaurálás</title>
+    <title lang="xx">American Restoration / Pitch Perfect</title>
+  </programme><programme start="20261201135000 +0000" stop="20261201145000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">ismeretterjeszto-musor</category>
+    <credits>
+      <director>Garth A. Dyke</director>
+      <director>Tara Shortt</director>
+      <producer>Emily Shank</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S1 E9 — Az arkansasi meló
+Egy katolikus pap meggyőzi idősebb Bryant és Petert, hogy ingyen építsenek neki egy esküvői pavilont. André és Joel 500 000 dollárnyi rönköt akar venni, ezért Haida Gwaii szigetére tart hidroplánnal.</desc>
+    <episode-num>S1 E9</episode-num>
+    <title lang="hu">A gerendák királyai</title>
+    <title lang="xx">Timber Kings / Arkansas Shuffle</title>
+  </programme><programme start="20261201145000 +0000" stop="20261201154500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E19 — Polgárháborús harc
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E19</episode-num>
+    <title lang="hu">Tűzben edzett / Kaszinós kihívás</title>
+    <title lang="xx">Forged in Fire / Casino Challenge</title>
+  </programme><programme start="20261201154500 +0000" stop="20261201164000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E20 — Kaszinós kihívás
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E20</episode-num>
+    <title lang="hu">Tűzben edzett / Halálos duó</title>
+    <title lang="xx">Forged in Fire / Deadly Duo</title>
+  </programme><programme start="20261201164000 +0000" stop="20261201174000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E1 — Ember, a hegy ellen
+Nem mindennapi doku-reality a favágókról, akik nagyon értik a dolgukat és mindezt be is akarják bizonyítani. Adott négy csapat, akik nemcsak a természettel veszik fel a harcot, hanem egymással is. Mindezt az oregon-i erdőségben, ahol a körülmények nem éppen ideálisak..</desc>
+    <episode-num>S1 E1</episode-num>
+    <title lang="hu">Favágók</title>
+    <title lang="xx">Ax Men / Man vs. Mountain</title>
+  </programme><programme start="20261201174000 +0000" stop="20261201181000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Sima vitorlázás, durva lovaglás
+Marc már újra vízre tenné a kézzel készült lakóhajót, de a család rossz élményei miatt ez a próbálkozása majdnem megfeneklik. Jarrett emberére akad, amikor a bizarr rakomány mellé még útitársat is kap.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Smooth Sailin', Rough Ridin'</title>
+  </programme><programme start="20261201181000 +0000" stop="20261201183500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S6 E9 — Minigolf és masszív fejfájás
+Néhány magánfuvarozó rájött arra, hogy vagyonokat kereshet olyan áruk szállításával, melyekhez a hagyományos fuvarozók hozzá sem érnének. Ezek a versenyképes és kreatív szállítók hajlandók plusz kilométereket bevállalni, vagy túlméretezett, alaktalan és furcsa rakományokat is leszállítani. Nézzék meg ezt a mindennapos harcot Amerika országútjain. Ki ér oda időben, kié a legnagyobb haszon és ki fut útlezárásba? Ebben a világban csak annyit érsz, amennyit az utolsó rakományod..</desc>
+    <episode-num>S6 E9</episode-num>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Mini Golf &amp;amp; Massive Headaches</title>
+  </programme><programme start="20261201183500 +0000" stop="20261201190000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Power Rangers és vámpírtőrök
+Jenn-nek talán a világot nem kell megmentenie, de a határidőt mindenképp tartania kell, amikor egy 5 méter magas Power Ranger figurát kell leszállítania egy zsúrba. Közben Todd és Tamera egy kimerítő, vámpíros rakománnyal New Orleans-be igyekszik.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Power Rangers &amp;amp; Vampire Dangers</title>
+  </programme><programme start="20261201190000 +0000" stop="20261201200000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Michael Davidson</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S2 E6
+A Mike Davidson műsorvezetésével készült, magával ragadó dokumentumfilm-sorozat által különleges munkafolyamatokba nyerhetünk betekintést. Nyomon követhetjük, ahogyan azokkal a védősisakos hősökkel dolgozik együtt, akik működésben tartják a világ legnagyobb és legkeményebb gépeit _ teljesítve a küldetéseket és elvégezve a munkát.</desc>
+    <episode-num>S2 E6</episode-num>
+    <title lang="hu">Hogyan javították meg?</title>
+    <title lang="xx">How Did They Fix That? / Snowbird Ski Resort</title>
+  </programme><programme start="20261201200000 +0000" stop="20261201210500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">ismeretterjeszto-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E4 — Manstein tartja a frontot
+A sorozat a második világháború legnagyobb hőseit mutatja be: azokat az embereket, akik akkor sem adták fel a harcot, amikor már minden reménytelennek tűnt. Sok esetben emberek százezreit mentették meg _ nem egyszer saját életük feláldozásával. A soha nem látott eredeti felvételeket a téma legnagyobb szakértői kommentálják, a legizgalmasabb jeleneteket pedig játékfilmes eszközökkel elevenítették fel a sorozat készítői.</desc>
+    <episode-num>S1 E4</episode-num>
+    <title lang="hu">Fejezetek a II. világháborúból</title>
+    <title lang="xx">Narrow Escapes Of World War II. / Manstein Holds the Line</title>
+  </programme><programme start="20261201210500 +0000" stop="20261201221000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E8 — Lejtőn
+A náci párt üstökösszerű hatalomra jutása 1930-ben kezdődött, amikor 107 mandátumot szerzett a német parlamentben, a Reichstagban. 1932 júliusában a náci párt 230 képviselőjével a Reichstag legnagyobb politikai pártja lett..</desc>
+    <episode-num>S1 E8</episode-num>
+    <title lang="hu">A náci párt felemelkedése</title>
+    <title lang="xx">The Rise Of The Nazi Party / Plots &amp;amp; Delusions</title>
+  </programme><programme start="20261201221000 +0000" stop="20261202002000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E47 — Utah Mammoth - Montréal Canadiens
+Az észak-amerikai profi jégkorongliga, a National Hockey League NHL 2026/2027 mérkőzése. A közvetítés vezető kommentátora Léderer Ákos, a hazai jégkorong-közvetítések egyik legismertebb és legnépszerűbb hangja.</desc>
+    <episode-num>E47</episode-num>
+    <title lang="hu">Ice Hockey - NHL</title>
+  </programme><programme start="20261202002000 +0000" stop="20261202011000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E19 — Polgárháborús harc
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E19</episode-num>
+    <title lang="hu">Tűzben edzett / Kaszinós kihívás</title>
+    <title lang="xx">Forged in Fire / Casino Challenge</title>
+  </programme><programme start="20261202011000 +0000" stop="20261202015000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E20 — Kaszinós kihívás
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E20</episode-num>
+    <title lang="hu">Tűzben edzett / Halálos duó</title>
+    <title lang="xx">Forged in Fire / Deadly Duo</title>
+  </programme><programme start="20261202015000 +0000" stop="20261202023500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Philip Nugus</director>
+      <actor>Sir Winston Churchill</actor>
+      <actor>Hermann Göring</actor>
+      <actor>Heinrich Himmler</actor>
+      <actor>Adolf Hitler</actor>
+      <actor>Robert Powell</actor>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">E5 — Zsidó és emigráns merényletkísérletek Hitler ellen
+A sorozat Adolf Hitler történetén keresztül mutatja be a nagylétszámú biztonsági egységét, testőrsége fenyegető jelenlétét. Hitler lengyelországi katonai főhadiszállása, amelyet különlegesen álcáztak és megerősítettek, számos merényletkísérlet áldozata lett _ köztük pedig volt egy, amelyik a legközelebb állt a sikerhez..</desc>
+    <episode-num>E5</episode-num>
+    <title lang="hu">Hitler testőrei</title>
+    <title lang="xx">Hitler's Bodyguard / Jewish and Emigre Attempts to Kill Hitler</title>
+  </programme><programme start="20261202023500 +0000" stop="20261202032000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <date>2026</date>
+    <desc lang="hu">S4 E7 — Rekorderek
+A Hadihajók ismeretterjesztő dokumentumfilm-sorozat a tengeri hadviselés fejlődését mutatja be. A sorozat fő témái között vannak a hajózás és a haditechnika változása az első és a második világháború idején, a híres tengeri ütköztek, csaták és túlélési történetek, valamint a harci hajók, rombolók és repülőgép-hordozók szerepe a katonai műveletekben.</desc>
+    <episode-num>S4 E7</episode-num>
+    <title lang="hu">Hadihajók</title>
+    <title lang="xx">Combat Ships / Record Breakers</title>
+  </programme><programme start="20261202032000 +0000" stop="20261202040500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Michael Davidson</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S2 E7
+A Mike Davidson műsorvezetésével készült, magával ragadó dokumentumfilm-sorozat által különleges munkafolyamatokba nyerhetünk betekintést. Nyomon követhetjük, ahogyan azokkal a védősisakos hősökkel dolgozik együtt, akik működésben tartják a világ legnagyobb és legkeményebb gépeit _ teljesítve a küldetéseket és elvégezve a munkát.</desc>
+    <episode-num>S2 E7</episode-num>
+    <title lang="hu">Hogyan javították meg?</title>
+    <title lang="xx">How Did They Fix That? / UPS Worldport</title>
+  </programme><programme start="20261202040500 +0000" stop="20261202044500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Finn-Erik Rognan</director>
+      <actor>Lance Mackey</actor>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">E3
+Alaszka fagyos és vadregényes vidékén járunk, ahol ez a dokumentum-sorozat valósághűen tükrözi a zord körülményeket. Egy csodálatos és különleges világ nyílik meg előttünk, amelyben ezúttal négylábú barátaink az igazi főszereplők. Bepillantást nyerhetünk ugyanis a világ leghíresebb és legelismertebb kutyaszánhúzói életébe.</desc>
+    <episode-num>E3</episode-num>
+    <title lang="hu">A jég hátán</title>
+  </programme><programme start="20261202044500 +0000" stop="20261202054500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <date>2026</date>
+    <desc lang="hu">S4 E8 — Rajtaütések
+A Hadihajók ismeretterjesztő dokumentumfilm-sorozat a tengeri hadviselés fejlődését mutatja be. A sorozat fő témái között vannak a hajózás és a haditechnika változása az első és a második világháború idején, a híres tengeri ütköztek, csaták és túlélési történetek, valamint a harci hajók, rombolók és repülőgép-hordozók szerepe a katonai műveletekben.</desc>
+    <episode-num>S4 E8</episode-num>
+    <title lang="hu">Hadihajók</title>
+    <title lang="xx">Combat Ships / Lightning Strikes</title>
+  </programme><programme start="20261202054500 +0000" stop="20261202064500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Michael Davidson</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S2 E8
+A Mike Davidson műsorvezetésével készült, magával ragadó dokumentumfilm-sorozat által különleges munkafolyamatokba nyerhetünk betekintést. Nyomon követhetjük, ahogyan azokkal a védősisakos hősökkel dolgozik együtt, akik működésben tartják a világ legnagyobb és legkeményebb gépeit _ teljesítve a küldetéseket és elvégezve a munkát.</desc>
+    <episode-num>S2 E8</episode-num>
+    <title lang="hu">Hogyan javították meg?</title>
+    <title lang="xx">How Did They Fix That? / Philadelphia Transit</title>
+  </programme><programme start="20261202064500 +0000" stop="20261202074000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E19 — Polgárháborús harc
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E19</episode-num>
+    <title lang="hu">Tűzben edzett / Kaszinós kihívás</title>
+    <title lang="xx">Forged in Fire / Casino Challenge</title>
+  </programme><programme start="20261202074000 +0000" stop="20261202084000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Matthew Shewchuk</director>
+      <director>Tim Hardy</director>
+      <producer>Mark Miller</producer>
+      <producer>Todd Serotiuk</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E5 — Felszabadítani az autópályát
+Ebben a kanadai reality sorozatban bemutatják nekünk, hogy a teherautók és a nehéz járművek szállítmányait milyen körültekintően és többszörösen biztosítják a különböző hatóságok által, vagy éppen az esetleges elakadásukat segítik. A sorozat leginkább az Ontario mentén elhelyezkedő 401-es főút forgalmára koncentrál.</desc>
+    <episode-num>S4 E5</episode-num>
+    <title lang="hu">Országúti életmentők</title>
+    <title lang="xx">Heavy Rescue: 401 / Free the Highway</title>
+  </programme><programme start="20261202084000 +0000" stop="20261202094000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E1 — Ember, a hegy ellen
+Nem mindennapi doku-reality a favágókról, akik nagyon értik a dolgukat és mindezt be is akarják bizonyítani. Adott négy csapat, akik nemcsak a természettel veszik fel a harcot, hanem egymással is. Mindezt az oregon-i erdőségben, ahol a körülmények nem éppen ideálisak..</desc>
+    <episode-num>S1 E1</episode-num>
+    <title lang="hu">Favágók</title>
+    <title lang="xx">Ax Men / Man vs. Mountain</title>
+  </programme><programme start="20261202094000 +0000" stop="20261202103500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E20 — Kaszinós kihívás
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E20</episode-num>
+    <title lang="hu">Tűzben edzett / Halálos duó</title>
+    <title lang="xx">Forged in Fire / Deadly Duo</title>
+  </programme><programme start="20261202103500 +0000" stop="20261202110000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Nagy disznók repülnek, kis kalózok repülnek
+Jarrett megtanulja, hogy a \"világ legnagyobb disznaja\" oda ül, ahova akar, amikor elfuvarozza a gigantikus méretű szállítmányt.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Big Pigs Fly, Little Pirates Cry</title>
+  </programme><programme start="20261202110000 +0000" stop="20261202113000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S6 E12 — A Rock-A-Fire összeroppanása
+Néhány magánfuvarozó rájött arra, hogy vagyonokat kereshet olyan áruk szállításával, melyekhez a hagyományos fuvarozók hozzá sem érnének. Ezek a versenyképes és kreatív szállítók hajlandók plusz kilométereket bevállalni, vagy túlméretezett, alaktalan és furcsa rakományokat is leszállítani. Nézzék meg ezt a mindennapos harcot Amerika országútjain. Ki ér oda időben, kié a legnagyobb haszon és ki fut útlezárásba? Ebben a világban csak annyit érsz, amennyit az utolsó rakományod..</desc>
+    <episode-num>S6 E12</episode-num>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / It's A Rock-A-Fire Implosion</title>
+  </programme><programme start="20261202113000 +0000" stop="20261202115500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Nagy szívás és leégés
+Marc egy 30 méter magas üveg vízipipát szállít Mile-High Citybe, de egy szétrobbant kerék miatt majdnem szilánkjaira töri az egészet.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Up in Smoke &amp;amp; Going Broke</title>
+  </programme><programme start="20261202115500 +0000" stop="20261202125000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Matthew Shewchuk</director>
+      <director>Tim Hardy</director>
+      <producer>Mark Miller</producer>
+      <producer>Todd Serotiuk</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E6 — Húzd meg és imádkozz
+Ebben a kanadai reality sorozatban bemutatják nekünk, hogy a teherautók és a nehéz járművek szállítmányait milyen körültekintően és többszörösen biztosítják a különböző hatóságok által, vagy éppen az esetleges elakadásukat segítik. A sorozat leginkább az Ontario mentén elhelyezkedő 401-es főút forgalmára koncentrál.</desc>
+    <episode-num>S4 E6</episode-num>
+    <title lang="hu">Országúti életmentők</title>
+    <title lang="xx">Heavy Rescue: 401 / Pull 'n Pray</title>
+  </programme><programme start="20261202125000 +0000" stop="20261202132000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Guy Fiorita</director>
+      <director>Rennik Soholt</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S5 E9
+Ricket mintha áramütés érné, amikor az 1900-as évekbeli elektro-sokk ébresztőórát kell kipofoznia, mert ehhez már szinte lehetetlen alkatrészt szerezni. Segíthet Leonard, a furcsa és tudományos kincsek gyűjtője?</desc>
+    <episode-num>S5 E9</episode-num>
+    <title lang="hu">Amerikai restaurálás</title>
+    <title lang="xx">American Restoration / Shocks Locks and Clocks</title>
+  </programme><programme start="20261202132000 +0000" stop="20261202134500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Guy Fiorita</director>
+      <director>Rennik Soholt</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S6 E10
+Amikor egy kuncsaft arra kéri Ricket, hogy az 1960-as Volkswagen Beetle-t alakítson át a Herbie mintájára gyerekággyá, Ron elviszi Leonardot, hogy felkutassák a tökéletes bogárhátút.</desc>
+    <episode-num>S6 E10</episode-num>
+    <title lang="hu">Amerikai restaurálás</title>
+    <title lang="xx">American Restoration / Bed, Bug and Beyond</title>
+  </programme><programme start="20261202134500 +0000" stop="20261202144000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">ismeretterjeszto-musor</category>
+    <credits>
+      <director>Garth A. Dyke</director>
+      <director>Tara Shortt</director>
+      <producer>Emily Shank</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S1 E10 — A főnök tud építeni
+Andrénak Ontarióba kell mennie, hogy hat év után először újra építkezési projektet vezessen. Beat segít egy állatfigura faragásában, Peter pedig mindent elkövet, hogy szabadságot kapjon Bryan Jr.-tól.</desc>
+    <episode-num>S1 E10</episode-num>
+    <title lang="hu">A gerendák királyai</title>
+    <title lang="xx">Timber Kings / The Boss Can Build</title>
+  </programme><programme start="20261202144000 +0000" stop="20261202153500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E21 — Halálos duó
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E21</episode-num>
+    <title lang="hu">Tűzben edzett / Tűz és víz</title>
+    <title lang="xx">Forged in Fire / Fire and Water</title>
+  </programme><programme start="20261202153500 +0000" stop="20261202163000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E22 — Tűz és víz
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E22</episode-num>
+    <title lang="hu">Tűzben edzett / Kalapácsok versenye</title>
+    <title lang="xx">Forged in Fire / Sledgehammer Showdown</title>
+  </programme><programme start="20261202163000 +0000" stop="20261202173000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E2 — Kockázat és jutalom
+Nem mindennapi doku-reality a favágókról, akik nagyon értik a dolgukat és mindezt be is akarják bizonyítani. Adott négy csapat, akik nemcsak a természettel veszik fel a harcot, hanem egymással is. Mindezt az oregon-i erdőségben, ahol a körülmények nem éppen ideálisak..</desc>
+    <episode-num>S1 E2</episode-num>
+    <title lang="hu">Favágók</title>
+    <title lang="xx">Ax Men / Risk and Reward</title>
+  </programme><programme start="20261202173000 +0000" stop="20261202175500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E1
+Stúdióbeszélgetés a mérkőzés előtt.</desc>
+    <episode-num>E1</episode-num>
+    <title lang="hu">Spíler stúdió</title>
+  </programme><programme start="20261202175500 +0000" stop="20261202201000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E141 — Real Sociedad - Real Madrid
+Spanyol első osztályú labdarúgó-bajnokság 2025/2026.</desc>
+    <episode-num>S2021 E141</episode-num>
+    <title lang="hu">Football - Primera División</title>
+  </programme><programme start="20261202201000 +0000" stop="20261202202500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E1
+Stúdióbeszélgetés a mérkőzés előtt.</desc>
+    <episode-num>E1</episode-num>
+    <title lang="hu">Spíler stúdió</title>
+  </programme><programme start="20261202202500 +0000" stop="20261202224500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E142 — Barcelona - Atlético de Madrid
+Spanyol első osztályú labdarúgó-bajnokság 2025/2026.</desc>
+    <episode-num>S2021 E142</episode-num>
+    <title lang="hu">Football - Primera División</title>
+  </programme><programme start="20261202224500 +0000" stop="20261203005500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E114 — Chelsea - Crystal Palace
+Angol első osztályú labdarúgó-bajnokság 2026/2027.</desc>
+    <episode-num>E114</episode-num>
+    <title lang="hu">Premier League legendás meccsek</title>
+  </programme><programme start="20261203005500 +0000" stop="20261203014500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Philip Nugus</director>
+      <actor>Sir Winston Churchill</actor>
+      <actor>Hermann Göring</actor>
+      <actor>Heinrich Himmler</actor>
+      <actor>Adolf Hitler</actor>
+      <actor>Robert Powell</actor>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">E6 — Megölni Hitlert a háború előtt
+A sorozat Adolf Hitler történetén keresztül mutatja be a nagylétszámú biztonsági egységét, testőrsége fenyegető jelenlétét. Hitler lengyelországi katonai főhadiszállása, amelyet különlegesen álcáztak és megerősítettek, számos merényletkísérlet áldozata lett _ köztük pedig volt egy, amelyik a legközelebb állt a sikerhez..</desc>
+    <episode-num>E6</episode-num>
+    <title lang="hu">Hitler testőrei</title>
+    <title lang="xx">Hitler's Bodyguard / Kill Hitler Before War Starts</title>
+  </programme><programme start="20261203014500 +0000" stop="20261203023000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Matthew Shewchuk</director>
+      <director>Tim Hardy</director>
+      <producer>Mark Miller</producer>
+      <producer>Todd Serotiuk</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E6 — Húzd meg és imádkozz
+Ebben a kanadai reality sorozatban bemutatják nekünk, hogy a teherautók és a nehéz járművek szállítmányait milyen körültekintően és többszörösen biztosítják a különböző hatóságok által, vagy éppen az esetleges elakadásukat segítik. A sorozat leginkább az Ontario mentén elhelyezkedő 401-es főút forgalmára koncentrál.</desc>
+    <episode-num>S4 E6</episode-num>
+    <title lang="hu">Országúti életmentők</title>
+    <title lang="xx">Heavy Rescue: 401 / Pull 'n Pray</title>
+  </programme><programme start="20261203023000 +0000" stop="20261203031500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <date>2026</date>
+    <desc lang="hu">S4 E8 — Rajtaütések
+A Hadihajók ismeretterjesztő dokumentumfilm-sorozat a tengeri hadviselés fejlődését mutatja be. A sorozat fő témái között vannak a hajózás és a haditechnika változása az első és a második világháború idején, a híres tengeri ütköztek, csaták és túlélési történetek, valamint a harci hajók, rombolók és repülőgép-hordozók szerepe a katonai műveletekben.</desc>
+    <episode-num>S4 E8</episode-num>
+    <title lang="hu">Hadihajók</title>
+    <title lang="xx">Combat Ships / Lightning Strikes</title>
+  </programme><programme start="20261203031500 +0000" stop="20261203040000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Michael Davidson</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S2 E8
+A Mike Davidson műsorvezetésével készült, magával ragadó dokumentumfilm-sorozat által különleges munkafolyamatokba nyerhetünk betekintést. Nyomon követhetjük, ahogyan azokkal a védősisakos hősökkel dolgozik együtt, akik működésben tartják a világ legnagyobb és legkeményebb gépeit _ teljesítve a küldetéseket és elvégezve a munkát.</desc>
+    <episode-num>S2 E8</episode-num>
+    <title lang="hu">Hogyan javították meg?</title>
+    <title lang="xx">How Did They Fix That? / Philadelphia Transit</title>
+  </programme><programme start="20261203040000 +0000" stop="20261203044000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Finn-Erik Rognan</director>
+      <actor>Lance Mackey</actor>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">E4
+Alaszka fagyos és vadregényes vidékén járunk, ahol ez a dokumentum-sorozat valósághűen tükrözi a zord körülményeket. Egy csodálatos és különleges világ nyílik meg előttünk, amelyben ezúttal négylábú barátaink az igazi főszereplők. Bepillantást nyerhetünk ugyanis a világ leghíresebb és legelismertebb kutyaszánhúzói életébe.</desc>
+    <episode-num>E4</episode-num>
+    <title lang="hu">A jég hátán</title>
+  </programme><programme start="20261203044000 +0000" stop="20261203064000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">dokumentumfilm</category>
+    <date>2026</date>
+    <desc lang="hu">S2 E1 — A videójátékok születése
+Egy elképesztő dokumentumsorozat arról, hogy hogyan nőtte ki magát egy apró játékvállalat _ a Parker Brothers, Milton Bradley és Ruth Handler közreműködésével _ egy milliárd dolláros birodalommá, amelyet ma Mattel néven ismerünk.</desc>
+    <episode-num>S2 E1</episode-num>
+    <title lang="hu">A játékok, amelyek megváltoztatták a világot</title>
+    <title lang="xx">The Toys That Built the World / The Birth of Video Games</title>
+  </programme><programme start="20261203064000 +0000" stop="20261203073500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E21 — Halálos duó
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E21</episode-num>
+    <title lang="hu">Tűzben edzett / Tűz és víz</title>
+    <title lang="xx">Forged in Fire / Fire and Water</title>
+  </programme><programme start="20261203073500 +0000" stop="20261203083500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Matthew Shewchuk</director>
+      <director>Tim Hardy</director>
+      <producer>Mark Miller</producer>
+      <producer>Todd Serotiuk</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E6 — Húzd meg és imádkozz
+Ebben a kanadai reality sorozatban bemutatják nekünk, hogy a teherautók és a nehéz járművek szállítmányait milyen körültekintően és többszörösen biztosítják a különböző hatóságok által, vagy éppen az esetleges elakadásukat segítik. A sorozat leginkább az Ontario mentén elhelyezkedő 401-es főút forgalmára koncentrál.</desc>
+    <episode-num>S4 E6</episode-num>
+    <title lang="hu">Országúti életmentők</title>
+    <title lang="xx">Heavy Rescue: 401 / Pull 'n Pray</title>
+  </programme><programme start="20261203083500 +0000" stop="20261203093500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E2 — Kockázat és jutalom
+Nem mindennapi doku-reality a favágókról, akik nagyon értik a dolgukat és mindezt be is akarják bizonyítani. Adott négy csapat, akik nemcsak a természettel veszik fel a harcot, hanem egymással is. Mindezt az oregon-i erdőségben, ahol a körülmények nem éppen ideálisak..</desc>
+    <episode-num>S1 E2</episode-num>
+    <title lang="hu">Favágók</title>
+    <title lang="xx">Ax Men / Risk and Reward</title>
+  </programme><programme start="20261203093500 +0000" stop="20261203103000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E22 — Tűz és víz
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E22</episode-num>
+    <title lang="hu">Tűzben edzett / Kalapácsok versenye</title>
+    <title lang="xx">Forged in Fire / Sledgehammer Showdown</title>
+  </programme><programme start="20261203103000 +0000" stop="20261203110000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Tűz és menekülés
+Jenn szomorú családi hírt kap, és Jarretthez fordul, hogy vegye át a bizarr rakományát. Dusty tipikus sármját felhasználva hűt le egy családot és leszállítja nekik a két antik tűzoltóautót.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Fire and Rescue</title>
+  </programme><programme start="20261203110000 +0000" stop="20261203113000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Nem látni a fától a Sherwood erdőt
+Todd és Tamera nehezen uralkodik magán, amikor kiderül, hogy az óriási Robin Hood szobor szállítás közben eltört. Samko a tűréshatár szélére kerül, amikor bepakolásnál kiderül, hogy a hatalmas farakomány megduplázódott.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Can't See the Sherwood Forrest for the Trees</title>
+  </programme><programme start="20261203113000 +0000" stop="20261203115500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">reality-musor</category>
+    <credits>
+      <director>Scott Rice</director>
+      <producer>Julian Sterbick-Myers</producer>
+      <producer>Laura Sobel</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">Sírok a művedért
+Jarrett szó szerint eldob egy egyedi műalkotást, amikor a kezébe akarja venni a dolgokat. Marc vaskos hüvelykujját mutatja fel, amikor meg akar szerezni egy óriás kerti szobrot.</desc>
+    <title lang="hu">Fuvarozók háborúja</title>
+    <title lang="xx">Shipping Wars / Crying for Your Art</title>
+  </programme><programme start="20261203115500 +0000" stop="20261203125500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Matthew Shewchuk</director>
+      <director>Tim Hardy</director>
+      <producer>Mark Miller</producer>
+      <producer>Todd Serotiuk</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E7 — Nagy a gond
+Ebben a kanadai reality sorozatban bemutatják nekünk, hogy a teherautók és a nehéz járművek szállítmányait milyen körültekintően és többszörösen biztosítják a különböző hatóságok által, vagy éppen az esetleges elakadásukat segítik. A sorozat leginkább az Ontario mentén elhelyezkedő 401-es főút forgalmára koncentrál.</desc>
+    <episode-num>S4 E7</episode-num>
+    <title lang="hu">Országúti életmentők</title>
+    <title lang="xx">Heavy Rescue: 401 / A Big Problem</title>
+  </programme><programme start="20261203125500 +0000" stop="20261203132500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Guy Fiorita</director>
+      <director>Rennik Soholt</director>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S5 E12
+A New Jersey vidámpark tulajdonosa egy Sandy hurrikán által tönkretett, 1920-as szellemkastélyba való kocsit akar restauráltatni. A műhelyben mindent megtesznek a történelmi darab helyreállításáért.</desc>
+    <episode-num>S5 E12</episode-num>
+    <title lang="hu">Amerikai restaurálás</title>
+    <title lang="xx">American Restoration / Riders of the Storm</title>
+  </programme><programme start="20261203132500 +0000" stop="20261203142500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">ismeretterjeszto-musor</category>
+    <credits>
+      <director>Garth A. Dyke</director>
+      <director>Tara Shortt</director>
+      <producer>Emily Shank</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S2 E1 — Öreg kutya, új trükkök
+A gerendák királyai sorozatban megismerkedhet a világ legjobb faházépítőivel, akik a gazdagok és híresek fából készült otthonait építik. Minden nap új megpróbáltatásokat hoz számukra: hiába ők a legjobbak, nekik sem egyszerű a munkájuk. Hol komplikált szerkezeteket kell felállítani a világ túlsó végében, hol heves temperamentumú ügyfelekkel kell bánniuk, hol öntelt mesteremberekkel, az időjárás viszontagságaival vagy egymással akad problémájuk _ a tét magasabb már nem is lehetne. A legegyszerűbb rutinfeladat is halálossá válhat, ha 1,8 tonnás gerendákat mozgat az ember, a csapat azonban minden akadállyal szembeszegülve váltja valóra az álmokat a világ legszebb, kézzel készített faházainak létrehozásával.</desc>
+    <episode-num>S2 E1</episode-num>
+    <title lang="hu">A gerendák királyai</title>
+    <title lang="xx">Timber Kings / Old Dog, New Tricks</title>
+  </programme><programme start="20261203142500 +0000" stop="20261203152500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E23 — Kalapácsok versenye
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E23</episode-num>
+    <title lang="hu">Tűzben edzett / Rejtélyes középkori kard</title>
+    <title lang="xx">Forged in Fire / Medieval Mystery Sword</title>
+  </programme><programme start="20261203152500 +0000" stop="20261203162500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E24 — Rejtélyes középkori kard
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E24</episode-num>
+    <title lang="hu">Tűzben edzett / A te döntésed</title>
+    <title lang="xx">Forged in Fire / Pick Your Poison</title>
+  </programme><programme start="20261203162500 +0000" stop="20261203172500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E3 — Lesújtó viharszezon
+Nem mindennapi doku-reality a favágókról, akik nagyon értik a dolgukat és mindezt be is akarják bizonyítani. Adott négy csapat, akik nemcsak a természettel veszik fel a harcot, hanem egymással is. Mindezt az oregon-i erdőségben, ahol a körülmények nem éppen ideálisak..</desc>
+    <episode-num>S1 E3</episode-num>
+    <title lang="hu">Favágók</title>
+    <title lang="xx">Ax Men / Storm Season Strikes</title>
+  </programme><programme start="20261203172500 +0000" stop="20261203194000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E48 — Al Hilal - Diriyah Club
+A Roshn Saudi League 2025/2026, szaudi liga futballmérkőzései.</desc>
+    <episode-num>E48</episode-num>
+    <title lang="hu">Roshn Saudi League</title>
+  </programme><programme start="20261205002000 +0000" stop="20261205005500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <title lang="hu">Spanyol vonal</title>
+  </programme><programme start="20261205005500 +0000" stop="20261205014500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Philip Nugus</director>
+      <actor>Sir Winston Churchill</actor>
+      <actor>Hermann Göring</actor>
+      <actor>Heinrich Himmler</actor>
+      <actor>Adolf Hitler</actor>
+      <actor>Robert Powell</actor>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">E8 — Veszélyes autóutak
+A sorozat Adolf Hitler történetén keresztül mutatja be a nagylétszámú biztonsági egységét, testőrsége fenyegető jelenlétét. Hitler lengyelországi katonai főhadiszállása, amelyet különlegesen álcáztak és megerősítettek, számos merényletkísérlet áldozata lett _ köztük pedig volt egy, amelyik a legközelebb állt a sikerhez..</desc>
+    <episode-num>E8</episode-num>
+    <title lang="hu">Hitler testőrei</title>
+    <title lang="xx">Hitler's Bodyguard / Dangerous Car Journeys</title>
+  </programme><programme start="20261205014500 +0000" stop="20261205023000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">hirmusor</category>
+    <credits>
+      <director>Matthew Shewchuk</director>
+      <director>Tim Hardy</director>
+      <producer>Mark Miller</producer>
+      <producer>Todd Serotiuk</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S4 E8 — Szent makréla, micsoda felfordulás!
+Ebben a kanadai reality sorozatban bemutatják nekünk, hogy a teherautók és a nehéz járművek szállítmányait milyen körültekintően és többszörösen biztosítják a különböző hatóságok által, vagy éppen az esetleges elakadásukat segítik. A sorozat leginkább az Ontario mentén elhelyezkedő 401-es főút forgalmára koncentrál.</desc>
+    <episode-num>S4 E8</episode-num>
+    <title lang="hu">Országúti életmentők</title>
+    <title lang="xx">Heavy Rescue: 401 / Holy Mackerel, What a Mess</title>
+  </programme><programme start="20261205023000 +0000" stop="20261205040000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">dokumentumfilm</category>
+    <date>2026</date>
+    <desc lang="hu">S2 E2 — A játékuniverzum mesterei
+Egy elképesztő dokumentumsorozat arról, hogy hogyan nőtte ki magát egy apró játékvállalat _ a Parker Brothers, Milton Bradley és Ruth Handler közreműködésével _ egy milliárd dolláros birodalommá, amelyet ma Mattel néven ismerünk.</desc>
+    <episode-num>S2 E2</episode-num>
+    <title lang="hu">A játékok, amelyek megváltoztatták a világot</title>
+    <title lang="xx">The Toys That Built the World / Masters of the Toy Universe</title>
+  </programme><programme start="20261205040000 +0000" stop="20261205041500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E6 — FC Barcelona - TOP20
+A sorozat bemutatja a La Liuga futball-legendáit.</desc>
+    <episode-num>E6</episode-num>
+    <title lang="hu">La Liga miniprogramok</title>
+  </programme><programme start="20261205041500 +0000" stop="20261205050000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E18 — Pankrátor különszám
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E18</episode-num>
+    <title lang="hu">Tűzben edzett / Polgárháborús harc</title>
+    <title lang="xx">Forged in Fire / Civil War Battle</title>
+  </programme><programme start="20261205050000 +0000" stop="20261205060000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E1 — Ember, a hegy ellen
+Nem mindennapi doku-reality a favágókról, akik nagyon értik a dolgukat és mindezt be is akarják bizonyítani. Adott négy csapat, akik nemcsak a természettel veszik fel a harcot, hanem egymással is. Mindezt az oregon-i erdőségben, ahol a körülmények nem éppen ideálisak..</desc>
+    <episode-num>S1 E1</episode-num>
+    <title lang="hu">Favágók</title>
+    <title lang="xx">Ax Men / Man vs. Mountain</title>
+  </programme><programme start="20261205060000 +0000" stop="20261205070000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <date>2026</date>
+    <desc lang="hu">S1 E2 — Kockázat és jutalom
+Nem mindennapi doku-reality a favágókról, akik nagyon értik a dolgukat és mindezt be is akarják bizonyítani. Adott négy csapat, akik nemcsak a természettel veszik fel a harcot, hanem egymással is. Mindezt az oregon-i erdőségben, ahol a körülmények nem éppen ideálisak..</desc>
+    <episode-num>S1 E2</episode-num>
+    <title lang="hu">Favágók</title>
+    <title lang="xx">Ax Men / Risk and Reward</title>
+  </programme><programme start="20261205070000 +0000" stop="20261205075500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2 E4
+Sportműsor-magazin Volosinovszki György vezetésével.</desc>
+    <episode-num>S2 E4</episode-num>
+    <title lang="hu">Prémium Sport Magazin</title>
+  </programme><programme start="20261205075500 +0000" stop="20261205085000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2 E5
+Sportműsor-magazin Volosinovszki György vezetésével.</desc>
+    <episode-num>S2 E5</episode-num>
+    <title lang="hu">Prémium Sport Magazin</title>
+  </programme><programme start="20261205085000 +0000" stop="20261205094500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2 E6
+Sportműsor-magazin Volosinovszki György vezetésével.</desc>
+    <episode-num>S2 E6</episode-num>
+    <title lang="hu">Prémium Sport Magazin</title>
+  </programme><programme start="20261205094500 +0000" stop="20261205095000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E3 — Farkas Norbert
+A SpílerTV 10. születésnapját köszöntő műsor.</desc>
+    <episode-num>E3</episode-num>
+    <title lang="hu">Spíler 10</title>
+  </programme><programme start="20261205095000 +0000" stop="20261205102500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E15 — 15. forduló
+A spanyol első osztályú labdarúgó-bajnokság 2026/2027 kísérőműsora.</desc>
+    <episode-num>E15</episode-num>
+    <title lang="hu">La Liga Show</title>
+  </programme><programme start="20261205102500 +0000" stop="20261205110000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <title lang="hu">Spanyol vonal</title>
+  </programme><programme start="20261205110000 +0000" stop="20261205115500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">ismeretterjeszto-musor</category>
+    <credits>
+      <director>Garth A. Dyke</director>
+      <director>Tara Shortt</director>
+      <producer>Emily Shank</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S1 E8 — Német hatékonyság
+Beat különleges, western stílusú szalont rak össze egy gazdag német párnak, akik stílusosan szeretnék szórakoztatni vendégeiket.</desc>
+    <episode-num>S1 E8</episode-num>
+    <title lang="hu">A gerendák királyai</title>
+    <title lang="xx">Timber Kings / German Efficiency</title>
+  </programme><programme start="20261205115500 +0000" stop="20261205125000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">szorakoztato-musor</category>
+    <credits>
+      <director>Alfonso Trinidad</director>
+      <producer>Matt Loomis</producer>
+      <producer>Brooke Taylor</producer>
+    </credits>
+    <date>2026</date>
+    <desc lang="hu">S8 E19 — Sarki kohó
+A sorozatban négy kovács versenyez a 10 000 dolláros díjért és a "Tűzben edzett" bajnok címéért. A kimerítő fordulók során a versenyzők megtervezik és elkészítik a halálos háborús fegyvereket.</desc>
+    <episode-num>S8 E19</episode-num>
+    <title lang="hu">Tűzben edzett / Kaszinós kihívás</title>
+    <title lang="xx">Forged in Fire / Casino Challenge</title>
+  </programme><programme start="20261205125000 +0000" stop="20261205125500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E42 — Canales
+A sorozat bemutatja a La Liuga futball-legendáit.</desc>
+    <episode-num>E42</episode-num>
+    <title lang="hu">La Liga miniprogramok</title>
+  </programme><programme start="20261205125500 +0000" stop="20261205150500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E144 — Real Racing Club - RC Deportivo
+Spanyol első osztályú labdarúgó-bajnokság 2025/2026.</desc>
+    <episode-num>S2021 E144</episode-num>
+    <title lang="hu">Football - Primera División</title>
+  </programme><programme start="20261205150500 +0000" stop="20261205151000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E45 — Mourino
+A sorozat bemutatja a La Liuga futball-legendáit.</desc>
+    <episode-num>E45</episode-num>
+    <title lang="hu">La Liga miniprogramok</title>
+  </programme><programme start="20261205151000 +0000" stop="20261205172000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E145 — Rayo Vallecano - Levante UD
+Spanyol első osztályú labdarúgó-bajnokság 2025/2026.</desc>
+    <episode-num>S2021 E145</episode-num>
+    <title lang="hu">Football - Primera División</title>
+  </programme><programme start="20261205172000 +0000" stop="20261205172500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E44 — Catena
+A sorozat bemutatja a La Liuga futball-legendáit.</desc>
+    <episode-num>E44</episode-num>
+    <title lang="hu">La Liga miniprogramok</title>
+  </programme><programme start="20261205172500 +0000" stop="20261205194000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E146 — Villarreal CF - Real Sociedad
+Spanyol első osztályú labdarúgó-bajnokság 2025/2026.</desc>
+    <episode-num>S2021 E146</episode-num>
+    <title lang="hu">Football - Primera División</title>
+  </programme><programme start="20261205194000 +0000" stop="20261205195500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">E1
+Stúdióbeszélgetés a mérkőzés előtt.</desc>
+    <episode-num>E1</episode-num>
+    <title lang="hu">Spíler stúdió</title>
+  </programme><programme start="20261205195500 +0000" stop="20261205222000 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E147 — BAR-CEL FC Barcelona - Celta
+Spanyol első osztályú labdarúgó-bajnokság 2025/2026.</desc>
+    <episode-num>S2021 E147</episode-num>
+    <title lang="hu">Football - Primera División</title>
+  </programme><programme start="20261205222000 +0000" stop="20261206002500 +0000" channel="Spiler2TV.hu">
+    <category lang="hu">Sports</category>
+    <date>2026</date>
+    <desc lang="hu">S2021 E146 — Villarreal CF - Real Sociedad
+Spanyol első osztályú labdarúgó-bajnokság 2025/2026.</desc>
+    <episode-num>S2021 E146</episode-num>
+    <title lang="hu">Football - Primera División</title>
   </programme></tv>
