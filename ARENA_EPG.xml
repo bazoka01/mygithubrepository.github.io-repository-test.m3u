@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="mikhoul/XMLTV-EPG-Tools" generator-info-url="https://github.com/mikhoul/XMLTV-EPG-Tools" generated-ts="1796240315"><channel id="ArenaSport1.bh">
+<?xml version="1.0" encoding="UTF-8"?><tv generator-info-name="mikhoul/XMLTV-EPG-Tools" generator-info-url="https://github.com/mikhoul/XMLTV-EPG-Tools" generated-ts="1796240315"><channel id="ArenaSport1.bh">
     <display-name>BH - Arena Sport 1</display-name>
     <icon src="https://iptv-epg.org/images/wpcV_PIauf9vQ6WdsWhFdQUEHl-dDdbNm_iSKuZ-_Usgq86fQKjcsTgSWAg8bNP1Q38gai040CWnQ7GIBIhrgRP9GKvc-ZsLL2qFEL8lk7kxLNDC"/>
   </channel><channel id="ArenaSport2.bh">
@@ -10489,7 +10489,7 @@ Elképesztő látvány és jól ismert pankrátorok az amerikai showműsorban.</
     <desc lang="hu">Brentford - Arsenal
 Az angol élvonalban minden meccs remek futballt hoz _ ráadásul magyarokért is szoríthatunk.</desc>
     <title lang="hu">Premier League legendás meccsek</title>
-  </programme><programme start="20261203073000 +0000" stop="20261203101500 +0000" channel="Match4.hu">
+  </programme><programme start="20261202203000+0000" stop="20261202230000+0000" channel="Match4.hu">
     <category lang="hu">Sports</category>
     <date>2026</date>
     <desc lang="hu">E122 — Liverpool - Sunderland
