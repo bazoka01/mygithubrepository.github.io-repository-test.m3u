@@ -89,6 +89,8 @@ http://ip365.cx:80/live/MAGWQAR2Y5W/ML657LUH/1205715.ts
 http://88.212.7.14/live/arena4/index.m3u8
 #EXTINF:-1 tvg-id="Match.4.hu" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Match4_2026.svg/1280px-Match4_2026.svg.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🏆 ARENA 🏆 ",Match 4
 http://141.94.193.53/Match4_HD/index.m3u8
+#EXTINF:-1 tvg-id="Match.4.hu" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Match4_2026.svg/1280px-Match4_2026.svg.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🏆 ARENA 🏆 ",Match 4
+https://node2-hu-bud-invitech.sweet.tv/stream/4e6w7ezeg6megqmkt2xxhcijddiqdjfe8keh4794ufencztvdwtfn8ux65jwye8mcnehcuvmyx3gy3gedx6mpfkcmgni93u4gx3vhz26ixxk9k9zfgttc5ri2djkp65bhwq8fb75dkxgqyv7n9tbtjwqzafmvpbre5968a8934uaga3d9wv34xw2xwhy3dg8tmpawss=.m3u8
 #EXTINF:-1 tvg-id="Spíler1.TV.hu" tvg-logo="https://iptv-epg.org/images/UlkEyjGoOUIIlLm4k-fv9jKvvHkvXQMU32fWQ3c0dhE3CfDUzskenmFsA3usZF85ZmY7zkRcfRmnkfEI2I57fSglBAvkS9jf9ZX3sxImGdGmpjE" group-title="🏆 ARENA 🏆 ",Spíler 1
 http://88.212.7.14/live/spiler1/index.m3u8
 #EXTINF:-1 tvg-id="Spíler2.TV.hu" tvg-logo="https://iptv-epg.org/images/bQ9CKBhnN5tQN59FIYxUgQCBNdPxM4MgmKscxj41-GloxiyhRqgjAdi_cWSgXWCQ-cuykzLEMjcNzkxQ6tUnKDJpYZ3PQbpTeu9Nu_p1NsM8uCc" group-title="🏆 ARENA 🏆 ",Spíler 2
