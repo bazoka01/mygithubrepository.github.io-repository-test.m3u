@@ -87,11 +87,11 @@ http://ip365.cx:80/live/MAGWQAR2Y5W/ML657LUH/1426549.ts
 http://ip365.cx:80/live/MAGWQAR2Y5W/ML657LUH/1205715.ts
 #EXTINF:-1 tvg-id="Aréna4.hu" tvg-logo="https://iptv-epg.org/images/NmSYg4QwhXzKOZu9ewMiotS19KB6bc46zVVa5sth9gdcg0NZJC9oLCNyuBm41JqQ_ji0P2VXF4foRj5_RjspehUE3Jtef8-U9-a4NP3Ju34" group-title="🏆 ARENA 🏆 ",Arena 4
 http://88.212.7.14/live/arena4/index.m3u8
-#EXTINF:-1 tvg-id="Match.4.hu" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Match4_2026.svg/1280px-Match4_2026.svg.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🏆 ARENA 🏆 ",Match 4
-http://141.94.193.53/Match4_HD/index.m3u8
-#EXTINF:-1 tvg-id="Match.4.hu" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Match4_2026.svg/1280px-Match4_2026.svg.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🏆 ARENA 🏆 ",Match 4
-http://dsaiiiilllliillsad.cdnip.online:8080/3B46XDvQRL/zzAx5iSM8I/3590?play_token=Spr0QKCQjf
 #EXTINF:-1 tvg-id="Spíler1.TV.hu" tvg-logo="https://iptv-epg.org/images/UlkEyjGoOUIIlLm4k-fv9jKvvHkvXQMU32fWQ3c0dhE3CfDUzskenmFsA3usZF85ZmY7zkRcfRmnkfEI2I57fSglBAvkS9jf9ZX3sxImGdGmpjE" group-title="🏆 ARENA 🏆 ",Spíler 1
 http://88.212.7.14/live/spiler1/index.m3u8
 #EXTINF:-1 tvg-id="Spíler2.TV.hu" tvg-logo="https://iptv-epg.org/images/bQ9CKBhnN5tQN59FIYxUgQCBNdPxM4MgmKscxj41-GloxiyhRqgjAdi_cWSgXWCQ-cuykzLEMjcNzkxQ6tUnKDJpYZ3PQbpTeu9Nu_p1NsM8uCc" group-title="🏆 ARENA 🏆 ",Spíler 2
 http://88.212.7.14/live/spiler2/index.m3u8
+#EXTINF:-1 tvg-id="Sport1.hu" tvg-logo="https://iptv-epg.org/images/qDFVoIPRRK7Ph5o4lwFzF9bQJEzSPDcCsWng51z1ib_JzIt8hJ0OyKjYYDysnXvmPDBrN_W4CSbJBLPniz49_yoae94cOoNhfSD0bMvc3yQ" group-title="🏆 ARENA 🏆 ",Sport 1
+http://88.212.7.14/live/sport1_hun/index.m3u8
+#EXTINF:-1 tvg-id="Sport2.hu" tvg-logo="https://iptv-epg.org/images/F-iPOS9oxiXeLsrybxJM7JUxGlcwIsWk9yyyESG7__J7CusGN53mKE-N7LPuHtJChFHJGx5nX1JBmjZlBiPT9ClrG75wg9thXnZ8i376LBE" group-title="🏆 ARENA 🏆 ",Sport 2
+http://88.212.7.14/live/sport2_hun/index.m3u8
