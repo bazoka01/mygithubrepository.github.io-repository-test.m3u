@@ -1,5 +1,7 @@
 #EXTM3U
 #EXTINF:-1 group-title="Pengu.uk Sport",Nova Sport 1
 https://pengu.uk/direct/pengutv/eyJpIjoiYTdfNjYxMTcwIiwiZiI6WyJhM18yNDA5MyJdfQ/live.ts?psig=1797634404.kGmDduhCDbakKbeAu4Ue3QYJJJDMTItzOiPooxdWTwk%3AZT7UDLlbDu_0gqSpANlWclWNFPBahQ6Bw428-GmFs3o
+#EXTINF:-1 group-title="Pengu.uk Film",HBO
+https://pengu.uk/hls/pengutv/eyJpIjoiYTNfODg3NiIsInQiOiJIVeKUgyBIQk8ifQ/index.m3u8?psig=1797637621.7__UeL1R4zsroXDAgZ2oGKob2Ymsew4CiyT1rHd_ULc%3Aqt_Bqh6le9xOcbvNTY-7LVvFRsrqFcluZY-mXibNZjM
 #EXTINF:-1 group-title="Pengu.uk Film",HBO 2
 https://pengu.uk/hls/pengutv/eyJpIjoiYTNfODg3NyIsInQiOiJIVeKUgyBIQk8gMiJ9/index.m3u8?psig=1797637218.hEel4fmx1WfIlr0yPbvBNJaXJS_42abOrPIR5aJh5AM%3A9gomPiaCmcrNXqrlfsApY97gXJ4lTBwEichRfW8rCRM
